@@ -23,6 +23,6 @@ A list of configuration keys currently understood by the extension:
 
 ``COLLECT_FILTER``              Import path to filter function that can
                                 manipulate blueprints before iterating in
-                                :meth:`~flask_collect.storage.base.StorageBase`.
+                                :class:`~flask_collect.storage.base.BaseStorage`.
                                 By default: *None*.
 =============================== =========================================
